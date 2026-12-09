@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&amp;S Dairy Yogurt</title>
+<meta name="claude:search" content="Tienda web de un negocio local de yogurt artesanal, en español e inglés, con estilo caribeño. El cliente elige sabor (natural o mora) y tamaño (litro, galón o 5 galones), llena el formulario de pedido con su nombre y si quiere domicilio, y lo envía por WhatsApp. Fondo vinotinto con ola de leche rosada, botellas y balde ilustrados, moras y hojas de palma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: alegre, caribeña, de barrio; pedir en un minuto.
+   IDEA: la etiqueta H&S convertida en un póster vivo: vinotinto profundo, ola de leche rosada, salpicaduras.
+   PICTURE: dos botellas (natural y mora) y un balde, moras y hojas de palma, en SVG grande.
+   COLOUR+TYPE: vinotinto dominante, rosado leche de apoyo, azul rey y cian de acento; Lilita One + Nunito.
+   LAYOUT: héroe a pantalla, franja de beneficios, catálogo con tarjetas ilustradas, "Haz tu pedido" sobre vinotinto, pie. */
+:root{color-scheme:light dark;--bg:light-dark(#fff5f9,#1a0c10);--card:light-dark(#ffffff,#2a141a);--ink:light-dark(#2a1218,#f8eaf0);--soft:light-dark(#7a5864,#cdb0bc);--wine:#6e1420;--wine2:#4a0b14;--wine3:#8e1d2c;--pink:#ec4f96;--pink2:light-dark(#ffd6e7,#4a2030);--blue:#2a2fa8;--cyan:#1fb0e6;--line:light-dark(#f3d3e1,#432330)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+button,input,select,textarea{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wave{display:block;width:100%;height:clamp(40px,6vw,90px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 75% 30%,var(--wine3),var(--wine) 45%,var(--wine2));color:#fff;position:relative;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(5vw,16px) 0;max-width:1180px;margin:0 auto;position:relative;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.03em;font-size:15px;line-height:1.15}
+.logo i{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal;font-family:"Lilita One";color:var(--wine);font-size:17px;box-shadow:0 0 0 3px var(--pink)}
+.logo b{color:#ff9cc8;display:block}
+.lang{display:flex;background:#ffffff1f;border-radius:99px;padding:4px}
+.lang button{background:none;border:0;color:#fff;padding:8px 16px;min-height:40px;border-radius:99px;cursor:pointer;font-weight:900}
+.lang button[aria-pressed=true]{background:#fff;color:var(--wine)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px) 0;position:relative;z-index:1}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--cyan);color:#fff;font-weight:900;padding:6px 16px;border-radius:99px;font-size:15px}
+.hero h1{font-size:clamp(64px,12vw,148px);margin:14px 0 6px;color:#fff;text-shadow:0 4px 0 var(--pink),0 8px 0 var(--blue),0 18px 30px #0006}
+.slogan{font-family:"Lilita One";font-size:clamp(26px,3.6vw,40px);line-height:1.1;color:#ffd0e4;margin:18px 0 8px}
+.sub{font-size:19px;color:#ffe6f0;margin:0 0 22px;max-width:28em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:900;font-size:18px;padding:16px 30px;border-radius:99px;text-decoration:none;box-shadow:0 6px 0 #a3245f;transition:transform .15s}
+.cta:hover{transform:translateY(-3px)}
+.cta.alt{background:transparent;box-shadow:inset 0 0 0 3px #fff}
+.art svg{width:100%;height:auto;display:block}
+.float{animation:fl 5s ease-in-out infinite}.float2{animation:fl 6s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr;text-align:center}.btns{justify-content:center}.sub{margin-inline:auto}.art{max-width:420px;margin:0 auto}}
+</style>
+<section class="hero">
+  <nav class="nav">
+    <div class="logo"><i>H&amp;S</i><span>H &amp; S PRODUCTION<b>DAIRY</b></span></div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+  <div class="hgrid">
+    <div>
+      <span class="chip" data-i="tag">Caribbean Taste · Artesanal</span>
+      <h1>Yoghurt</h1>
+      <p class="slogan" data-i="slogan">El sabor del Caribe, hecho en casa.</p>
+      <p class="sub" data-i="sub">Cremoso, natural y con cultivos vivos.</p>
+      <div class="btns">
+        <a class="cta" href="#catalogo" data-i="heroBtn">Pide el tuyo</a>
+        <a class="cta alt" href="https://wa.me/573123370008">WhatsApp</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 460 420">
+        <defs>
+          <linearGradient id="pk" x1="0" x2="1"><stop offset="0" stop-color="#f2b3cf"/><stop offset=".5" stop-color="#fde6f0"/><stop offset="1" stop-color="#e392b6"/></linearGradient>
+          <linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#ece2c8"/><stop offset=".5" stop-color="#fffaee"/><stop offset="1" stop-color="#dccfae"/></linearGradient>
+          <linearGradient id="bk" x1="0" x2="1"><stop offset="0" stop-color="#e2ddd8"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#cdc6bf"/></linearGradient>
+          <radialGradient id="mo" cx=".35" cy=".3"><stop offset="0" stop-color="#7d3a8c"/><stop offset="1" stop-color="#2a0b33"/></radialGradient>
+          <g id="leaf"><path d="M0 0C40-20 90-10 130 30 80 20 40 25 0 0z" fill="#1d8a5a"/><path d="M0 0C40 10 80 20 130 30" stroke="#0d5c39" stroke-width="2" fill="none"/></g>
+          <g id="berry"><circle r="9" fill="url(#mo)"/><circle cx="-6" cy="-5" r="7" fill="url(#mo)"/><circle cx="6" cy="-5" r="7" fill="url(#mo)"/><circle cx="0" cy="-11" r="6" fill="url(#mo)"/><circle cx="-2" cy="-3" r="2" fill="#fff" opacity=".5"/></g>
+          <g id="lbl"><rect width="96" height="62" fill="#6e1420"/><rect width="96" height="8" fill="#1fb0e6"/><text x="48" y="42" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="20" fill="#fff">Yoghurt</text><rect y="54" width="96" height="8" fill="#ec4f96"/></g>
+        </defs>
+        <use href="#leaf" transform="translate(20 60) rotate(-30) scale(1.3)" opacity=".85"/>
+        <use href="#leaf" transform="translate(440 40) rotate(150) scale(1.2)" opacity=".8"/>
+        <use href="#leaf" transform="translate(445 300) rotate(200) scale(1)" opacity=".7"/>
+        <ellipse cx="235" cy="398" rx="200" ry="16" fill="#000" opacity=".3"/>
+        <!-- balde -->
+        <path d="M250 200h180l-15 195H265z" fill="url(#bk)"/>
+        <rect x="244" y="186" width="192" height="22" rx="7" fill="#c8102e"/>
+        <path d="M258 228q82 80 164 0" fill="none" stroke="#fff" stroke-width="5" opacity=".85"/>
+        <use href="#lbl" transform="translate(292 290)"/>
+        <!-- botella natural -->
+        <rect x="88" y="78" width="38" height="24" rx="6" fill="#fff"/>
+        <path d="M91 102h32c0 20 32 28 32 58v222q0 16-16 16H74q-16 0-16-16V160c0-30 33-38 33-58z" fill="url(#cr)"/>
+        <use href="#lbl" transform="translate(59 220)"/>
+        <!-- botella mora -->
+        <g transform="translate(108 -18)">
+          <rect x="88" y="78" width="38" height="24" rx="6" fill="#fff"/>
+          <path d="M91 102h32c0 20 32 28 32 58v240q0 16-16 16H74q-16 0-16-16V160c0-30 33-38 33-58z" fill="url(#pk)"/>
+          <use href="#lbl" transform="translate(59 238)"/>
+          <path d="M72 170q-4 60 0 150" stroke="#fff" stroke-width="6" fill="none" opacity=".55" stroke-linecap="round"/>
+        </g>
+        <!-- salpicadura -->
+        <g class="float" fill="#f7a6c9">
+          <path d="M150 70c30-50 100-45 100-15s-40 12-55 35-55 10-45-20z"/>
+          <circle cx="272" cy="40" r="12"/><circle cx="300" cy="78" r="7"/><circle cx="130" cy="40" r="8"/><circle cx="240" cy="14" r="5"/>
+        </g>
+        <g class="float2">
+          <use href="#berry" transform="translate(40 380) scale(1.4)"/>
+          <use href="#berry" transform="translate(70 395) scale(1.1)"/>
+          <use href="#berry" transform="translate(430 395) scale(1.3)"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C200 0 380 90 640 50S1100 0 1440 45V90H0z" fill="var(--pink2)"/></svg>
+</section>
+
+<style>
+.ben{background:var(--pink2)}
+.ben h2{color:var(--wine);text-align:center}
+:root[data-theme=dark] .ben h2{color:#ffb3d3}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ben h2{color:#ffb3d3}}
+.ben ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.ben li{background:var(--card);border-radius:24px;padding:22px 16px;text-align:center;font-weight:900;font-size:18px;box-shadow:0 8px 0 var(--line)}
+.ben .ic{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center}
+.ben .ic svg{width:34px;height:34px}
+.ben small{display:block;font-weight:600;color:var(--soft);font-size:15px;margin-top:4px}
+</style>
+<section class="ben band"><div class="wrap">
+  <h2 data-i="benT">¿Por qué nuestro yogurt?</h2>
+  <ul id="benList"></ul>
+</div></section>
+
+<style>
+.cat{background:var(--bg)}
+.cat .hd{text-align:center;max-width:640px;margin:0 auto}
+.cat h2{color:var(--blue)}
+:root[data-theme=dark] .cat h2{color:#a9adff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .cat h2{color:#a9adff}}
+.cat .hd p{color:var(--soft);margin:10px 0 0}
+.flav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:26px;margin-top:34px}
+.fc{background:var(--card);border-radius:30px;overflow:hidden;box-shadow:0 14px 40px #6e142022}
+.fc .top{position:relative;padding:26px 24px 20px;display:flex;align-items:center;gap:18px;color:#fff;min-height:170px}
+.fc .top svg{width:90px;height:150px;flex:none;filter:drop-shadow(0 8px 10px #0004)}
+.fc .top small{font-weight:900;letter-spacing:.04em;opacity:.9}
+.fc h3{font-size:44px}
+.fc .top p{margin:4px 0 0;opacity:.92;font-size:16px}
+.sz{padding:8px 18px 18px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 8px;border-bottom:2px dashed var(--line)}
+.row:last-child{border:0}
+.row .s{display:flex;align-items:center;gap:12px}
+.row .ico{width:42px;height:42px;border-radius:14px;background:var(--pink2);display:grid;place-items:center;flex:none}
+.row .ico svg{width:24px;height:26px}
+.row b{display:block;font-size:18px}.row small{color:var(--soft)}
+.step{display:flex;align-items:center;gap:4px;background:var(--bg);border-radius:99px;padding:4px}
+.step button{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 2px 0 var(--line)}
+.step button.plus{background:var(--pink);color:#fff;box-shadow:0 3px 0 #a3245f}
+.step output{min-width:2em;text-align:center;font-weight:900;font-size:18px}
+.row.on .ico{background:var(--pink);}.row.on .ico svg *{fill:#fff}
+</style>
+<section class="cat band" id="catalogo"><div class="wrap">
+  <div class="hd">
+    <h2 data-i="catT">Elige tu yogurt</h2>
+    <p data-i="catP">Escoge sabor, tamaño y cantidad. El precio te lo confirmamos por WhatsApp.</p>
+  </div>
+  <div class="flav" id="flav"></div>
+</div></section>
+
+<style>
+.ord{background:var(--wine);color:#fff;position:relative}
+.ord .wave{position:absolute;left:0;top:-1px;transform:rotate(180deg)}
+.ord .wrap{position:relative;padding-top:clamp(20px,4vw,50px)}
+.ord h2{color:#fff;text-shadow:0 4px 0 var(--pink)}
+.ord .lead{color:#ffd6e7;margin:10px 0 0;font-size:18px}
+.og{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px;margin-top:28px;align-items:start}
+form{background:var(--card);color:var(--ink);border-radius:30px;padding:clamp(20px,3vw,34px);display:grid;gap:18px;grid-template-columns:1fr 1fr}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:800;align-content:start}
+label small{font-weight:600;color:var(--soft)}
+input,select,textarea{width:100%;padding:13px 15px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none;box-shadow:0 0 0 4px #ec4f9633}
+textarea{min-height:90px;resize:vertical}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;padding:0;margin:0}
+.seg legend{font-weight:800;margin-bottom:8px;padding:0}
+.seg label{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer}
+.seg input{width:22px;height:22px;accent-color:var(--pink)}
+.seg label:has(input:checked){border-color:var(--pink);background:color-mix(in srgb,var(--pink) 12%,transparent)}
+.req{color:var(--pink)}
+#addrBox{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sum{background:linear-gradient(160deg,#ffe0ee,#ffc3dc);color:#3a0f1a;border-radius:30px;padding:24px;position:sticky;top:16px;box-shadow:0 10px 0 #00000033}
+.sum h3{font-size:30px;color:var(--wine)}
+.sum ul{list-style:none;margin:12px 0 0;padding:0}
+.sum li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:2px dashed #e9a3c3;font-weight:700}
+.sum li b{white-space:nowrap;color:var(--wine)}
+.empty{color:#8a5266;font-weight:600!important}
+.send{width:100%;margin-top:18px;border:0;border-radius:99px;padding:17px;background:#25d366;color:#06301a;font-weight:900;font-size:18px;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:10px;box-shadow:0 6px 0 #129a48}
+.send:hover{transform:translateY(-2px)}
+.err{color:#b3123f;font-weight:800;font-size:15px;margin:12px 0 0;min-height:1.2em}
+.note{font-size:15px;color:#6b3346;margin:6px 0 0}
+.ok{display:none;margin-top:12px;background:#fff;border-radius:14px;padding:12px;font-size:15px}
+.ok a{color:var(--blue);font-weight:900}
+@media(max-width:860px){.og{grid-template-columns:1fr}.sum{position:static}}
+@media(max-width:560px){form,#addrBox{grid-template-columns:1fr}.seg{grid-template-columns:1fr}}
+</style>
+<section class="ord band" id="pedido">
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C200 0 380 90 640 50S1100 0 1440 45V90H0z" fill="var(--bg)"/></svg>
+  <div class="wrap">
+    <h2 data-i="ordT">Haz tu pedido</h2>
+    <p class="lead" data-i="ordP">Déjanos tus datos y te escribimos por WhatsApp con el total.</p>
+    <div class="og">
+      <form id="f" novalidate>
+        <label><span><span data-i="fName">Nombre completo</span> <span class="req">*</span></span>
+          <input id="name" autocomplete="name" required></label>
+        <label><span><span data-i="fPhone">Tu WhatsApp</span> <span class="req">*</span></span>
+          <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required></label>
+        <fieldset class="seg full">
+          <legend data-i="fHow">¿Cómo lo quieres recibir?</legend>
+          <label><input type="radio" name="how" value="dom" checked><span data-i="fDom">Domicilio</span></label>
+          <label><input type="radio" name="how" value="rec"><span data-i="fRec">Recojo yo</span></label>
+        </fieldset>
+        <div id="addrBox" class="full">
+          <label><span><span data-i="fAddr">Dirección</span> <span class="req">*</span></span>
+            <input id="addr" autocomplete="street-address"></label>
+          <label><span data-i="fHood">Barrio / referencia</span>
+            <input id="hood"></label>
+        </div>
+        <label><span data-i="fWhen">¿Para cuándo?</span>
+          <input id="when" data-ph="phWhen" placeholder="Ej: hoy en la tarde"></label>
+        <label><span data-i="fPay">Forma de pago</span>
+          <select id="pay">
+            <option value="nequi" data-i="pNequi">Nequi</option>
+            <option value="cash" data-i="pCash">Efectivo</option>
+          </select></label>
+        <label class="full"><span data-i="fNotes">Notas</span> <small data-i="fNotesS">Opcional: algo más que debamos saber.</small>
+          <textarea id="notes"></textarea></label>
+      </form>
+      <aside class="sum" aria-live="polite">
+        <h3 data-i="sumT">Tu pedido</h3>
+        <ul id="sumList"></ul>
+        <button class="send" id="send" type="button">
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#06301a" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>
+          <span data-i="sendB">Enviar pedido por WhatsApp</span></button>
+        <p class="err" id="err"></p>
+        <div class="ok" id="ok"></div>
+        <p class="note" data-i="sumN">Te respondemos con el valor total de tu pedido.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--wine2);color:#ffd6e7}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+footer b{display:block;color:#fff;font-size:14px;letter-spacing:.04em}
+footer a{color:#fff;font-weight:900;overflow-wrap:anywhere}
+footer .wm{font-family:"Lilita One";font-size:40px;color:#fff;line-height:1;text-shadow:0 3px 0 var(--pink)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;display:none;align-items:center;gap:8px;background:var(--pink);color:#fff;font-weight:900;padding:14px 20px;border-radius:99px;text-decoration:none;box-shadow:0 8px 20px #0005}
+.fab span{background:#fff;color:var(--pink);border-radius:99px;min-width:28px;height:28px;display:grid;place-items:center;padding:0 6px}
+@media(max-width:860px){footer .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band"><div class="wrap">
+  <div><div class="wm">Yoghurt</div><span data-i="footS">H &amp; S Production Dairy · El sabor del Caribe, hecho en casa.</span></div>
+  <div><b>WHATSAPP</b><a href="https://wa.me/573123370008">312 337 0008</a></div>
+  <div><b>NEQUI</b>315 795 1563</div>
+  <div><b>E-MAIL</b><a href="mailto:h.s.homemadeproduction@gmail.com">h.s.homemadeproduction@gmail.com</a></div>
+</div></footer>
+<a class="fab" id="fab" href="#pedido"><span id="fabN">0</span><b data-i="fab">Haz tu pedido</b></a>
+
+<script>
+{
+/* ====== CONFIGURACIÓN (editar aquí) ====== */
+var WA = '573123370008';
+var FLAVORS = [
+  {id:'nat', es:'Natural', en:'Natural', dEs:'Suave y cremoso, el clásico de la casa.', dEn:'Smooth and creamy, the house classic.', bg:'linear-gradient(135deg,#2a2fa8,#1fb0e6)', fill:'#fff6e3'},
+  {id:'mor', es:'Mora', en:'Blackberry', dEs:'Con el toque frutal de la mora.', dEn:'With a fruity blackberry twist.', bg:'linear-gradient(135deg,#6e1420,#ec4f96)', fill:'#f7b3d0'}
+];
+var SIZES = [
+  {id:'l',  es:'Litro',     en:'Liter',     sEs:'Botella 1.000 mL',   sEn:'1,000 mL bottle', ic:'b'},
+  {id:'g',  es:'Galón',     en:'Gallon',    sEs:'Balde aprox. 3,8 L', sEn:'Pail approx. 3.8 L', ic:'p'},
+  {id:'g5', es:'5 galones', en:'5 gallons', sEs:'Balde aprox. 19 L',  sEn:'Pail approx. 19 L', ic:'p'}
+];
+var BENEFITS = [
+  {es:'Artesanal',          en:'Homemade',        dEs:'Hecho en casa',            dEn:'Made at home',            c:'#ec4f96', i:'home'},
+  {es:'Cultivos vivos',     en:'Live cultures',   dEs:'Natural, con probióticos', dEn:'Natural, with probiotics', c:'#1fb0e6', i:'leaf'},
+  {es:'Apoya tus defensas', en:'Immune support',  dEs:'Respuesta inmunológica',   dEn:'Immune response',          c:'#2a2fa8', i:'shield'},
+  {es:'Alto en proteína',   en:'Rich in protein', dEs:'Nutritivo y saciante',     dEn:'Nourishing and filling',   c:'#6e1420', i:'bolt'},
+  {es:'Fácil de digerir',   en:'Easy to digest',  dEs:'Bajo en lactosa',          dEn:'Low in lactose',           c:'#1d8a5a', i:'heart'}
+];
+/* ========================================= */
+
+var ICONS = {
+  home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" fill="#fff"/>',
+  leaf:'<path d="M20 3C9 3 4 9 4 16c0 2 1 4 1 4s1-6 9-9c-6 4-7 8-7 8 9 1 13-6 13-16z" fill="#fff"/>',
+  shield:'<path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="#fff"/><path d="M8 12l3 3 5-6" stroke="#2a2fa8" stroke-width="2.5" fill="none" stroke-linecap="round"/>',
+  bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="#fff"/>',
+  heart:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z" fill="#fff"/>'
+};
+var SZI = {
+  b:'<svg viewBox="0 0 24 26"><path d="M10 1h4v3c0 2 4 3 4 6v13a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10c0-3 4-4 4-6z" fill="#ec4f96"/></svg>',
+  p:'<svg viewBox="0 0 24 26"><path d="M3 7h18l-2 17H5z" fill="#ec4f96"/><rect x="2" y="5" width="20" height="4" rx="1" fill="#6e1420"/></svg>'
+};
+function bottle(fill){
+  return '<svg viewBox="0 0 90 150"><rect x="33" y="2" width="24" height="16" rx="4" fill="#fff"/><path d="M35 18h20c0 12 20 17 20 36v84q0 10-10 10H25q-10 0-10-10V54c0-19 20-24 20-36z" fill="'+fill+'"/><rect x="15" y="70" width="60" height="38" fill="#6e1420"/><rect x="15" y="70" width="60" height="5" fill="#1fb0e6"/><text x="45" y="96" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="12" fill="#fff">Yoghurt</text><path d="M24 60q-2 30 0 70" stroke="#fff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/></svg>';
+}
+
+var T = {
+ es:{tag:'Caribbean Taste · Artesanal',slogan:'El sabor del Caribe, hecho en casa.',sub:'Cremoso, natural y con cultivos vivos.',heroBtn:'Pide el tuyo',benT:'¿Por qué nuestro yogurt?',catT:'Elige tu yogurt',catP:'Escoge sabor, tamaño y cantidad. El precio te lo confirmamos por WhatsApp.',ordT:'Haz tu pedido',ordP:'Déjanos tus datos y te escribimos por WhatsApp con el total.',fName:'Nombre completo',fPhone:'Tu WhatsApp',fHow:'¿Cómo lo quieres recibir?',fDom:'Domicilio',fRec:'Recojo yo',fAddr:'Dirección',fHood:'Barrio / referencia',fWhen:'¿Para cuándo?',phWhen:'Ej: hoy en la tarde',fPay:'Forma de pago',pNequi:'Nequi',pCash:'Efectivo',fNotes:'Notas',fNotesS:'Opcional: algo más que debamos saber.',sumT:'Tu pedido',sendB:'Enviar pedido por WhatsApp',sumN:'Te respondemos con el valor total de tu pedido.',footS:'H & S Production Dairy · El sabor del Caribe, hecho en casa.',fab:'Haz tu pedido',
+  flavor:'SABOR',empty:'Aún no has elegido tu yogurt.',eItems:'Elige al menos un yogurt.',eName:'Escribe tu nombre.',ePhone:'Escribe tu número de WhatsApp.',eAddr:'Escribe la dirección para el domicilio.',
+  okT:'Se abrió WhatsApp con tu pedido. Si no se abrió, ',okL:'toca aquí',
+  mHi:'¡Hola H&S Dairy! Quiero hacer un pedido de yogurt:',mName:'Nombre',mPhone:'WhatsApp',mHow:'Entrega',mDom:'Domicilio',mRec:'Recoge en el punto',mAddr:'Dirección',mHood:'Barrio/referencia',mWhen:'Para cuándo',mPay:'Pago',mNotes:'Notas',mEnd:'¿Me confirmas el valor total? ¡Gracias!'},
+ en:{tag:'Caribbean Taste · Homemade',slogan:'A taste of the Caribbean, made at home.',sub:'Creamy, natural and full of live cultures.',heroBtn:'Get yours',benT:'Why our yogurt?',catT:'Choose your yogurt',catP:'Pick flavor, size and quantity. We confirm the price on WhatsApp.',ordT:'Place your order',ordP:'Leave your details and we will message you on WhatsApp with the total.',fName:'Full name',fPhone:'Your WhatsApp',fHow:'How do you want it?',fDom:'Delivery',fRec:'Pick up',fAddr:'Address',fHood:'Neighborhood / landmark',fWhen:'When?',phWhen:'E.g. this afternoon',fPay:'Payment',pNequi:'Nequi',pCash:'Cash',fNotes:'Notes',fNotesS:'Optional: anything else we should know.',sumT:'Your order',sendB:'Send order on WhatsApp',sumN:'We will reply with your order total.',footS:'H & S Production Dairy · A taste of the Caribbean, made at home.',fab:'Place your order',
+  flavor:'FLAVOR',empty:'No yogurt chosen yet.',eItems:'Choose at least one yogurt.',eName:'Enter your name.',ePhone:'Enter your WhatsApp number.',eAddr:'Enter the delivery address.',
+  okT:'WhatsApp opened with your order. If it did not open, ',okL:'tap here',
+  mHi:'Hi H&S Dairy! I would like to order yogurt:',mName:'Name',mPhone:'WhatsApp',mHow:'Delivery',mDom:'Home delivery',mRec:'Pick up',mAddr:'Address',mHood:'Neighborhood/landmark',mWhen:'When',mPay:'Payment',mNotes:'Notes',mEnd:'Could you confirm the total? Thank you!'}
+};
+
+var lang = 'es', qty = {};
+try { lang = localStorage.getItem('hs_lang') || 'es'; qty = JSON.parse(localStorage.getItem('hs_cart') || '{}') || {}; } catch(e) {}
+var $ = function(id){ return document.getElementById(id); };
+var esc = function(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+var t = function(k){ return T[lang][k]; };
+function save(){ try{ localStorage.setItem('hs_cart', JSON.stringify(qty)); localStorage.setItem('hs_lang', lang);}catch(e){} }
+
+function renderBen(){
+  $('benList').innerHTML = BENEFITS.map(function(b){
+    return '<li><div class="ic" style="background:' + b.c + '"><svg viewBox="0 0 24 24">' + ICONS[b.i] + '</svg></div>' + esc(b[lang]) + '<small>' + esc(lang==='es'?b.dEs:b.dEn) + '</small></li>';
+  }).join('');
+}
+function renderCat(){
+  $('flav').innerHTML = FLAVORS.map(function(f){
+    return '<article class="fc"><div class="top" style="background:' + f.bg + '">' + bottle(f.fill) + '<div><small>' + t('flavor') + '</small><h3>' + esc(f[lang]) + '</h3><p>' + esc(lang==='es'?f.dEs:f.dEn) + '</p></div></div><div class="sz">' +
+      SIZES.map(function(s){
+        var k = f.id + '_' + s.id, n = qty[k] || 0;
+        return '<div class="row' + (n?' on':'') + '"><div class="s"><span class="ico">' + SZI[s.ic] + '</span><span><b>' + esc(s[lang]) + '</b><small>' + esc(lang==='es'?s.sEs:s.sEn) + '</small></span></div>' +
+          '<div class="step"><button type="button" data-k="' + k + '" data-d="-1" aria-label="−">−</button><output>' + n + '</output><button type="button" class="plus" data-k="' + k + '" data-d="1" aria-label="+">+</button></div></div>';
+      }).join('') + '</div></article>';
+  }).join('');
+}
+function items(){
+  var out = [];
+  FLAVORS.forEach(function(f){ SIZES.forEach(function(s){ var n = qty[f.id+'_'+s.id]||0; if(n>0) out.push({f:f,s:s,n:n}); }); });
+  return out;
+}
+function renderSum(){
+  var it = items(), total = it.reduce(function(a,x){ return a + x.n; }, 0);
+  $('sumList').innerHTML = it.length ? it.map(function(x){
+    return '<li><span>' + esc(x.f[lang]) + ' · ' + esc(x.s[lang]) + '</span><b>× ' + x.n + '</b></li>';
+  }).join('') : '<li class="empty">' + t('empty') + '</li>';
+  $('fabN').textContent = total;
+  $('fab').style.display = total ? 'inline-flex' : 'none';
+}
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i]').forEach(function(el){ var v = T[lang][el.dataset.i]; if(v) el.textContent = v; });
+  document.querySelectorAll('[data-ph]').forEach(function(el){ el.placeholder = T[lang][el.dataset.ph]; });
+  document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===lang); });
+  renderBen(); renderCat(); renderSum();
+}
+function how(){ return document.querySelector('input[name=how]:checked').value; }
+function toggleAddr(){ $('addrBox').style.display = how()==='dom' ? '' : 'none'; }
+
+document.querySelectorAll('[data-lang]').forEach(function(b){
+  b.addEventListener('click', function(){ lang = b.dataset.lang; save(); applyLang(); });
+});
+$('flav').addEventListener('click', function(e){
+  var b = e.target.closest('button[data-k]'); if(!b) return;
+  var k = b.dataset.k; qty[k] = Math.max(0, Math.min(99, (qty[k]||0) + Number(b.dataset.d)));
+  b.parentNode.querySelector('output').textContent = qty[k];
+  b.closest('.row').classList.toggle('on', qty[k] > 0);
+  save(); renderSum(); $('err').textContent = '';
+});
+document.querySelectorAll('input[name=how]').forEach(function(r){ r.addEventListener('change', toggleAddr); });
+$('f').addEventListener('submit', function(e){ e.preventDefault(); });
+
+$('send').addEventListener('click', function(){
+  var it = items(), name = $('name').value.trim(), phone = $('phone').value.trim(), addr = $('addr').value.trim();
+  var err = !it.length ? 'eItems' : !name ? 'eName' : !phone ? 'ePhone' : (how()==='dom' && !addr) ? 'eAddr' : '';
+  if(err){ $('err').textContent = t(err); var map={eName:'name',ePhone:'phone',eAddr:'addr'}; if(map[err]) $(map[err]).focus(); else $('catalogo').scrollIntoView(); return; }
+  $('err').textContent = '';
+  var L = [t('mHi'), ''];
+  it.forEach(function(x){ L.push('• ' + x.n + ' × ' + x.f[lang] + ' – ' + x.s[lang]); });
+  L.push('', t('mName') + ': ' + name, t('mPhone') + ': ' + phone, t('mHow') + ': ' + (how()==='dom' ? t('mDom') : t('mRec')));
+  if(how()==='dom'){ L.push(t('mAddr') + ': ' + addr); if($('hood').value.trim()) L.push(t('mHood') + ': ' + $('hood').value.trim()); }
+  if($('when').value.trim()) L.push(t('mWhen') + ': ' + $('when').value.trim());
+  L.push(t('mPay') + ': ' + $('pay').options[$('pay').selectedIndex].text);
+  if($('notes').value.trim()) L.push(t('mNotes') + ': ' + $('notes').value.trim());
+  L.push('', t('mEnd'));
+  var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(L.join('\n'));
+  var ok = $('ok');
+  ok.innerHTML = esc(t('okT')) + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(t('okL')) + '</a>.';
+  ok.style.display = 'block';
+  var w = null; try { w = window.open(url, '_blank'); } catch(e) {}
+  if(!w) { try { location.href = url; } catch(e) {} }
+});
+
+toggleAddr(); applyLang();
+}
+</script>
+</body>
+</html>
