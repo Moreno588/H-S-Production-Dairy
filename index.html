@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>H&amp;S Dairy Yogurt</title>
 <meta name="claude:search" content="Tienda web de un negocio local de yogurt artesanal, en español e inglés, con estilo caribeño. El cliente elige sabor (natural o mora) y tamaño (litro, galón o 5 galones), llena el formulario de pedido con su nombre y si quiere domicilio, y lo envía por WhatsApp. Fondo vinotinto con ola de leche rosada, botellas y balde ilustrados, moras y hojas de palma.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%236e1420'/%3E%3Crect x='26' y='8' width='12' height='7' rx='2' fill='%23fff'/%3E%3Cpath d='M27 15h10c0 6 9 8 9 17v18q0 6-6 6H24q-6 0-6-6V32c0-9 9-11 9-17z' fill='%23f7a6c9'/%3E%3Crect x='18' y='33' width='28' height='12' fill='%232a2fa8'/%3E%3Cpath d='M23 30q-1 10 0 20' stroke='%23fff' stroke-width='2.5' fill='none' opacity='.7' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#6e1420">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
@@ -68,7 +71,7 @@ button,input,select,textarea{font:inherit;font-size:16px}
       <p class="sub" data-i="sub">Cremoso, natural y con cultivos vivos.</p>
       <div class="btns">
         <a class="cta" href="#catalogo" data-i="heroBtn">Pide el tuyo</a>
-        <a class="cta alt" href="https://wa.me/573123370008">WhatsApp</a>
+        <a class="cta alt" href="#pagar" data-i="payBtn">Pagar con Nequi</a>
       </div>
     </div>
     <div class="art" aria-hidden="true">
@@ -252,6 +255,45 @@ textarea{min-height:90px;resize:vertical}
 </section>
 
 <style>
+.pay{background:var(--pink2)}
+.pay .pg{max-width:620px;margin:28px auto 0}.pay .hd{text-align:center;max-width:640px;margin:0 auto}
+.safe{margin:18px 0 0;padding:14px 16px;border-radius:16px;background:#ffffff1a;color:#fff;font-weight:700;font-size:15px}
+.pay h2{color:var(--wine)}
+:root[data-theme=dark] .pay h2{color:#ffb3d3}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pay h2{color:#ffb3d3}}
+.pay .lead{color:var(--soft);margin:10px 0 0;font-size:18px}
+.numc{background:linear-gradient(150deg,var(--wine),var(--wine3));color:#fff;border-radius:30px;padding:clamp(22px,3vw,34px);box-shadow:0 10px 0 #4a0b1455}
+.numc small{font-weight:900;letter-spacing:.06em;color:#ffc3dc}
+.num{font-family:"Lilita One";font-size:clamp(40px,6vw,60px);line-height:1;margin:8px 0 4px;white-space:nowrap}
+.numc p{margin:0 0 18px;color:#ffe0ee}
+.copy{border:0;border-radius:99px;padding:14px 26px;background:#fff;color:var(--wine);font-weight:900;font-size:17px;cursor:pointer;min-height:48px}
+.copy.done{background:#25d366;color:#06301a}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:flex;gap:12px;align-items:flex-start;color:#ffe0ee;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-weight:900}
+@media(max-width:820px){.pay .pg{grid-template-columns:1fr}}
+</style>
+<section class="pay band" id="pagar"><div class="wrap">
+  <div class="hd"><h2 data-i="payT">Paga con Nequi</h2>
+  <p class="lead" data-i="payP">Cuando te confirmemos el total, puedes pagar desde Nequi o desde la app de tu banco.</p></div>
+  <div class="pg">
+    <div class="numc">
+      <small data-i="payL">NÚMERO NEQUI</small>
+      <div class="num">315 795 1563</div>
+      <p>H &amp; S Production Dairy</p>
+      <button class="copy" id="copy" type="button" data-i="copyB">Copiar número</button>
+      <ol class="steps">
+        <li data-i="s1">Abre Nequi o la app de tu banco.</li>
+        <li data-i="s2">Envía el dinero al número 315 795 1563.</li>
+        <li data-i="s3">Escribe el valor que te confirmamos por WhatsApp.</li>
+        <li data-i="s4">Te confirmamos por WhatsApp cuando el pago se vea en nuestro Nequi.</li>
+      </ol>
+      <p class="safe" data-i="safe">Este es nuestro único número de pago. Nunca te pediremos pagar a otro número.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
 footer{background:var(--wine2);color:#ffd6e7}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:22px;align-items:start}
 footer b{display:block;color:#fff;font-size:14px;letter-spacing:.04em}
@@ -265,7 +307,7 @@ footer .wm{font-family:"Lilita One";font-size:40px;color:#fff;line-height:1;text
 <footer class="band"><div class="wrap">
   <div><div class="wm">Yoghurt</div><span data-i="footS">H &amp; S Production Dairy · El sabor del Caribe, hecho en casa.</span></div>
   <div><b>WHATSAPP</b><a href="https://wa.me/573123370008">312 337 0008</a></div>
-  <div><b>NEQUI</b>315 795 1563</div>
+  <div><b>NEQUI</b><a href="#pagar">315 795 1563</a></div>
   <div><b>E-MAIL</b><a href="mailto:h.s.homemadeproduction@gmail.com">h.s.homemadeproduction@gmail.com</a></div>
 </div></footer>
 <a class="fab" id="fab" href="#pedido"><span id="fabN">0</span><b data-i="fab">Haz tu pedido</b></a>
@@ -309,10 +351,12 @@ function bottle(fill){
 
 var T = {
  es:{tag:'Caribbean Taste · Artesanal',slogan:'El sabor del Caribe, hecho en casa.',sub:'Cremoso, natural y con cultivos vivos.',heroBtn:'Pide el tuyo',benT:'¿Por qué nuestro yogurt?',catT:'Elige tu yogurt',catP:'Escoge sabor, tamaño y cantidad. El precio te lo confirmamos por WhatsApp.',ordT:'Haz tu pedido',ordP:'Déjanos tus datos y te escribimos por WhatsApp con el total.',fName:'Nombre completo',fPhone:'Tu WhatsApp',fHow:'¿Cómo lo quieres recibir?',fDom:'Domicilio',fRec:'Recojo yo',fAddr:'Dirección',fHood:'Barrio / referencia',fWhen:'¿Para cuándo?',phWhen:'Ej: hoy en la tarde',fPay:'Forma de pago',pNequi:'Nequi',pCash:'Efectivo',fNotes:'Notas',fNotesS:'Opcional: algo más que debamos saber.',sumT:'Tu pedido',sendB:'Enviar pedido por WhatsApp',sumN:'Te respondemos con el valor total de tu pedido.',footS:'H & S Production Dairy · El sabor del Caribe, hecho en casa.',fab:'Haz tu pedido',
+  payBtn:'Pagar con Nequi',payT:'Paga con Nequi',payP:'Cuando te confirmemos el total, puedes pagar desde Nequi o desde la app de tu banco.',payL:'NÚMERO NEQUI',copyB:'Copiar número',copied:'¡Copiado!',s1:'Abre Nequi o la app de tu banco.',s2:'Envía el dinero al número 315 795 1563.',s3:'Escribe el valor que te confirmamos por WhatsApp.',s4:'Te confirmamos por WhatsApp cuando el pago se vea en nuestro Nequi.',safe:'Este es nuestro único número de pago. Nunca te pediremos pagar a otro número.',
   flavor:'SABOR',empty:'Aún no has elegido tu yogurt.',eItems:'Elige al menos un yogurt.',eName:'Escribe tu nombre.',ePhone:'Escribe tu número de WhatsApp.',eAddr:'Escribe la dirección para el domicilio.',
   okT:'Se abrió WhatsApp con tu pedido. Si no se abrió, ',okL:'toca aquí',
   mHi:'¡Hola H&S Dairy! Quiero hacer un pedido de yogurt:',mName:'Nombre',mPhone:'WhatsApp',mHow:'Entrega',mDom:'Domicilio',mRec:'Recoge en el punto',mAddr:'Dirección',mHood:'Barrio/referencia',mWhen:'Para cuándo',mPay:'Pago',mNotes:'Notas',mEnd:'¿Me confirmas el valor total? ¡Gracias!'},
  en:{tag:'Caribbean Taste · Homemade',slogan:'A taste of the Caribbean, made at home.',sub:'Creamy, natural and full of live cultures.',heroBtn:'Get yours',benT:'Why our yogurt?',catT:'Choose your yogurt',catP:'Pick flavor, size and quantity. We confirm the price on WhatsApp.',ordT:'Place your order',ordP:'Leave your details and we will message you on WhatsApp with the total.',fName:'Full name',fPhone:'Your WhatsApp',fHow:'How do you want it?',fDom:'Delivery',fRec:'Pick up',fAddr:'Address',fHood:'Neighborhood / landmark',fWhen:'When?',phWhen:'E.g. this afternoon',fPay:'Payment',pNequi:'Nequi',pCash:'Cash',fNotes:'Notes',fNotesS:'Optional: anything else we should know.',sumT:'Your order',sendB:'Send order on WhatsApp',sumN:'We will reply with your order total.',footS:'H & S Production Dairy · A taste of the Caribbean, made at home.',fab:'Place your order',
+  payBtn:'Pay with Nequi',payT:'Pay with Nequi',payP:'Once we confirm your total, you can pay from Nequi or your bank app.',payL:'NEQUI NUMBER',copyB:'Copy number',copied:'Copied!',s1:'Open Nequi or your bank app.',s2:'Send the money to 315 795 1563.',s3:'Enter the amount we confirmed on WhatsApp.',s4:'We confirm on WhatsApp once the payment shows in our Nequi.',safe:'This is our only payment number. We will never ask you to pay a different number.',
   flavor:'FLAVOR',empty:'No yogurt chosen yet.',eItems:'Choose at least one yogurt.',eName:'Enter your name.',ePhone:'Enter your WhatsApp number.',eAddr:'Enter the delivery address.',
   okT:'WhatsApp opened with your order. If it did not open, ',okL:'tap here',
   mHi:'Hi H&S Dairy! I would like to order yogurt:',mName:'Name',mPhone:'WhatsApp',mHow:'Delivery',mDom:'Home delivery',mRec:'Pick up',mAddr:'Address',mHood:'Neighborhood/landmark',mWhen:'When',mPay:'Payment',mNotes:'Notes',mEnd:'Could you confirm the total? Thank you!'}
@@ -395,6 +439,11 @@ $('send').addEventListener('click', function(){
   ok.style.display = 'block';
   var w = null; try { w = window.open(url, '_blank'); } catch(e) {}
   if(!w) { try { location.href = url; } catch(e) {} }
+});
+
+$('copy').addEventListener('click', function(){
+  var b = this, done = function(){ b.textContent = t('copied'); b.classList.add('done'); setTimeout(function(){ b.textContent = t('copyB'); b.classList.remove('done'); }, 2000); };
+  try { navigator.clipboard.writeText('3157951563').then(done, function(){ b.textContent = '3157951563'; }); } catch(e) { b.textContent = '3157951563'; }
 });
 
 toggleAddr(); applyLang();
